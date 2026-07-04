@@ -1,0 +1,121 @@
+{
+  "business": {
+    "name": "PowerFit Gym",
+    "type": "gym",
+    "tagline": "Transform Your Body, Transform Your Life",
+    "phone": "+919876543210",
+    "email": "info@powerfitgym.com",
+    "address": "123 Fitness Road, Andheri West, Mumbai, Maharashtra 400053",
+    "google_maps": "https://maps.google.com/?q=PowerFit+Gym+Mumbai",
+    "website": "https://powerfitgym.com",
+
+    "hours": {
+      "monday_to_friday": "5:00 AM - 11:00 PM",
+      "saturday": "6:00 AM - 10:00 PM",
+      "sunday": "7:00 AM - 2:00 PM"
+    },
+
+    "membership_plans": [
+      {
+        "name": "Monthly Basic",
+        "price": 1500,
+        "currency": "INR",
+        "duration": "1 month",
+        "features": ["Gym floor access", "Locker facility", "Drinking water & towel"]
+      },
+      {
+        "name": "Quarterly Premium",
+        "price": 4000,
+        "currency": "INR",
+        "duration": "3 months",
+        "features": ["Gym floor access", "Personal trainer (2x/week)", "Diet plan consultation", "Locker facility"]
+      },
+      {
+        "name": "Half-Yearly Gold",
+        "price": 7000,
+        "currency": "INR",
+        "duration": "6 months",
+        "features": ["Unlimited gym access", "Personal trainer (3x/week)", "Custom diet plan", "Body composition analysis", "Locker facility"]
+      },
+      {
+        "name": "Annual VIP",
+        "price": 12000,
+        "currency": "INR",
+        "duration": "12 months",
+        "features": ["Unlimited gym access", "Daily personal trainer", "Custom diet plan", "Supplements discount (10%)", "Guest pass (2/month)", "Priority booking", "Free body composition analysis (monthly)"]
+      }
+    ],
+
+    "trainers": [
+      {
+        "name": "Rahul Sharma",
+        "specialization": "Weight Training & Bodybuilding",
+        "experience": "8 years",
+        "certifications": ["ACE Certified Personal Trainer", "ISSA Sports Nutrition"],
+        "bio": "Former state-level bodybuilder with 8 years of coaching experience. Specializes in muscle building and strength training."
+      },
+      {
+        "name": "Priya Patel",
+        "specialization": "Yoga & Flexibility",
+        "experience": "6 years",
+        "certifications": ["RYT 500", "Prenatal Yoga Certified"],
+        "bio": "Yoga instructor trained in Rishikesh. Conducts morning yoga batches and specializes in flexibility and stress management."
+      },
+      {
+        "name": "Vikram Singh",
+        "specialization": "CrossFit & HIIT",
+        "experience": "5 years",
+        "certifications": ["CrossFit Level 2", "TRX Certified"],
+        "bio": "High-energy trainer specializing in functional fitness, fat loss, and endurance training."
+      }
+    ],
+
+    "offers": [
+      {
+        "title": "Summer Special",
+        "description": "Get 30% off on annual VIP membership. Limited period offer!",
+        "valid_until": "2026-08-31",
+        "code": "SUMMER30"
+      },
+      {
+        "title": "Refer a Friend",
+        "description": "Refer a friend and both get 1 month free extension on your membership.",
+        "valid_until": "2026-12-31",
+        "code": "REFER2026"
+      }
+    ],
+
+    "payment": {
+      "upi_id": "powerfitgym@paytm",
+      "payment_link": "https://rzp.io/l/powerfitgym"
+    },
+
+    "escalation": {
+      "phone": "+919876543211",
+      "name": "Amit (Manager)"
+    },
+
+    "faqs": [
+      {
+        "question": "Do you offer a free trial?",
+        "answer": "Yes! We offer a free 1-day trial. You can book it through our WhatsApp assistant or visit the gym directly."
+      },
+      {
+        "question": "Is there a joining fee?",
+        "answer": "No, there is no separate joining fee. The membership price includes everything."
+      },
+      {
+        "question": "Can I freeze my membership?",
+        "answer": "Yes, you can freeze your membership for up to 15 days per year for medical or travel reasons. Contact the front desk."
+      },
+      {
+        "question": "Do you have parking?",
+        "answer": "Yes, we have free two-wheeler parking and paid four-wheeler parking available."
+      },
+      {
+        "question": "What should I bring for my first visit?",
+        "answer": "Bring a valid ID proof, comfortable workout clothes, and sports shoes. We provide towels and drinking water."
+      }
+    ]
+  }
+}

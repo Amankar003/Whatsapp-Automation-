@@ -1,0 +1,125 @@
+{
+  "media": {
+    "gym_photos": [
+      {
+        "id": "gym_interior_1",
+        "description": "Main workout floor with modern equipment",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      },
+      {
+        "id": "gym_cardio",
+        "description": "Cardio section with treadmills and cycles",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      }
+    ],
+    "trainer_photos": [
+      {
+        "id": "trainer_rahul",
+        "trainer_name": "Rahul Sharma",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      },
+      {
+        "id": "trainer_priya",
+        "trainer_name": "Priya Patel",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      },
+      {
+        "id": "trainer_vikram",
+        "trainer_name": "Vikram Singh",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      }
+    ],
+    "documents": [
+      {
+        "id": "membership_brochure",
+        "description": "Complete membership brochure with pricing and facilities",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "filename": "PowerFit_Membership_Brochure.pdf"
+      },
+      {
+        "id": "diet_plan_veg",
+        "description": "Vegetarian diet plan for muscle gain",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "filename": "Diet_Plan_Vegetarian.pdf"
+      },
+      {
+        "id": "diet_plan_nonveg",
+        "description": "Non-vegetarian diet plan for muscle gain",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "filename": "Diet_Plan_NonVegetarian.pdf"
+      },
+      {
+        "id": "workout_plan_beginner",
+        "description": "Beginner workout plan (4 weeks)",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "filename": "Workout_Plan_Beginner.pdf"
+      },
+      {
+        "id": "workout_plan_advanced",
+        "description": "Advanced workout plan (8 weeks)",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "filename": "Workout_Plan_Advanced.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "id": "gym_tour",
+        "description": "Virtual tour of PowerFit Gym showing all facilities",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "video",
+        "mime_type": "video/mp4"
+      }
+    ],
+    "banners": [
+      {
+        "id": "offer_summer",
+        "description": "Summer special offer banner - 30% off annual VIP",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      }
+    ],
+    "transformations": [
+      {
+        "id": "transformation_1",
+        "description": "Member transformation - 3 month progress",
+        "url": "",
+        "whatsapp_media_id": null,
+        "type": "image",
+        "mime_type": "image/jpeg"
+      }
+    ]
+  }
+}
